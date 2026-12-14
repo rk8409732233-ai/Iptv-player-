@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Lumina Stream</string>
+    <string name="tagline">Liquid Glass IPTV &amp; M3U8 Player</string>
+
+    <!-- Navigation -->
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_direct_stream">Stream</string>
+    <string name="nav_equalizer">Equalizer</string>
+
+    <!-- Playlists Screen -->
+    <string name="playlists_title">Playlists</string>
+    <string name="add_playlist">Add Playlist</string>
+    <string name="import_m3u_url">M3U / M3U8 URL</string>
+    <string name="import_local_file">Import Local File</string>
+    <string name="load_demo_streams">Load Public Test Streams</string>
+    <string name="playlist_name_label">Playlist Name</string>
+    <string name="playlist_url_label">M3U / M3U8 / IP Playlist URL</string>
+    <string name="playlist_user_agent_label">Custom User-Agent (Optional)</string>
+    <string name="playlist_referer_label">Custom Referer (Optional)</string>
+    <string name="refresh_playlist">Refresh Playlist</string>
+    <string name="delete_playlist">Delete Playlist</string>
+    <string name="empty_playlists_title">No Playlists Yet</string>
+    <string name="empty_playlists_subtitle">Paste any M3U or M3U8 URL, import a local playlist file, or launch a direct IP stream link.</string>
+
+    <!-- Channels Screen -->
+    <string name="channels_title">Channels</string>
+    <string name="search_channels_hint">Search channels, groups, or URLs…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="filter_recent">Recent</string>
+    <string name="empty_channels_title">No Channels Found</string>
+    <string name="empty_channels_subtitle">Import an M3U/M3U8 playlist or adjust your category and search filters.</string>
+
+    <!-- Direct Stream Screen -->
+    <string name="direct_stream_title">Direct IP &amp; Stream</string>
+    <string name="direct_stream_subtitle">Play any HLS (.m3u8), MPEG-DASH (.mpd), RTSP, HTTP/HTTPS IP stream, or MP4/TS link with custom headers.</string>
+    <string name="stream_url_label">Stream URL (http://, https://, rtsp://, IP)</string>
+    <string name="stream_title_label">Channel Title (Optional)</string>
+    <string name="play_now">Launch Player</string>
+    <string name="recent_streams">Recently Played</string>
+    <string name="protocol_auto">Auto-Detect</string>
+
+    <!-- Equalizer Screen -->
+    <string name="equalizer_title">Acoustic Equalizer</string>
+    <string name="equalizer_subtitle">Hardware-accelerated multi-band DSP attached to live playback audio</string>
+    <string name="eq_master_toggle">Enable Equalizer</string>
+    <string name="eq_presets">Sound Presets</string>
+    <string name="eq_bass_boost">Bass Boost</string>
+    <string name="eq_virtualizer">3D Surround</string>
+    <string name="eq_reset">Reset Flat</string>
+
+    <!-- Player Controls -->
+    <string name="player_live">LIVE</string>
+    <string name="player_aspect_ratio">Aspect Ratio</string>
+    <string name="player_speed">Playback Speed</string>
+    <string name="player_tracks">Quality, Audio &amp; Subtitles</string>
+    <string name="player_sleep_timer">Sleep Timer</string>
+    <string name="player_stream_info">Stream Diagnostics</string>
+    <string name="player_lock_screen">Lock Controls</string>
+    <string name="player_unlock_screen">Tap to Unlock</string>
+    <string name="player_pip">Picture in Picture</string>
+    <string name="player_retry">Retry Stream</string>
+    <string name="player_previous_channel">Previous Channel</string>
+    <string name="player_next_channel">Next Channel</string>
+    <string name="player_channel_drawer">Channel Guide</string>
+
+    <!-- Common Actions -->
+    <string name="cancel">Cancel</string>
+    <string name="import_action">Import</string>
+    <string name="close">Close</string>
+    <string name="done">Done</string>
+    <string name="favorite_toggle">Toggle Favorite</string>
+    <string name="back">Back</string>
+</resources>

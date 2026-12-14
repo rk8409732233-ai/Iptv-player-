@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Stream",
+  "description": "Liquid Glass M3U & M3U8 IPTV playlist player with universal stream support, advanced playback controls, and a custom hardware audio equalizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
